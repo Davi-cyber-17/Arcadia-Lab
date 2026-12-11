@@ -1,0 +1,4 @@
+html,body{margin:0;height:100%;background:#070b17;color:#e8ecff;font-family:"Segoe UI",system-ui,sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:.5rem;box-sizing:border-box;text-align:center}
+button{font:inherit;padding:.5rem 1.1rem;border-radius:999px;border:0;background:linear-gradient(90deg,#22d3ee,#8b5cf6);color:#04101c;font-weight:700;cursor:pointer}
+#info{color:#93a0c8}
